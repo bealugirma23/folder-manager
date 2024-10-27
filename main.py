@@ -5,6 +5,8 @@ import os
 from shutil import move
 from pyuac import main_requires_admin
 
+import utils.transport
+import utils.session
 # Main directory
 global user
 user = os.getenv('username')
